@@ -1,0 +1,20 @@
+{
+  "name": "socketio",
+  "package": "python-socketio",
+  "version": "1.0.0",
+  "title": "مكتبة socketio — Socket.IO للغة APL",
+  "description": "Socket.IO. كلمات عربية للغة APL تلف حزمة socketio.",
+  "entry": "socketio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-socketio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "socketio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-socketio"
+}
