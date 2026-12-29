@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة socketio للغة APL
 
 Socket.IO. كلمات عربية للغة APL تلف حزمة Python الحقيقية `socketio`.
